@@ -1,9 +1,5 @@
 Go in a nutshell:
 
-Certainly. I'll add simple explanations for each line of code in the examples:
-
-Go in a nutshell:
-
 1. Statically Typed Language
 ```go
 var myVariable string // Explicitly declare a string variable
